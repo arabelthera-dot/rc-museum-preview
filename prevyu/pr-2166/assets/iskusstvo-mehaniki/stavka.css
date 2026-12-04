@@ -1,0 +1,4 @@
+/* «Ставка до ответа» — варианты (stavka.js) */
+.stavka-varianty{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.stavka-varianty .btn.vybran{background:var(--gold-g);color:var(--gold);border-color:var(--gold)}
+.stavka-varianty .btn:disabled{cursor:default;opacity:.85}
