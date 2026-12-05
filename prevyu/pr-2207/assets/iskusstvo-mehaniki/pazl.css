@@ -1,0 +1,16 @@
+/* «Собери пазл» — доска и плитки (pazl.js) */
+.pazl-doska{display:grid;grid-template-columns:repeat(var(--n),1fr);grid-template-rows:repeat(var(--n),1fr);gap:2px;max-width:720px;width:100%;background:var(--line);border-radius:10px;overflow:hidden;margin:14px 0 8px}
+.pz{border:0;padding:0;cursor:pointer;background-repeat:no-repeat;outline-offset:-3px;transition:filter .2s}
+.pz.vybran{outline:3px solid var(--gold);filter:brightness(1.15)}
+.pz:focus-visible{outline:3px solid #ffdf70}
+.pazl-doska.sobran{gap:0}
+.pazl-doska.sobran .pz{cursor:default}
+/* три уровня пазла (Р909 п.20): переключатель над доской */
+.pazl-urovni{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.pazl-urovni .btn{padding:8px 14px;font-size:14px}
+.pazl-urovni .btn[aria-pressed="true"]{background:var(--gold-g);color:var(--gold);border-color:var(--gold)}
+.pazl-doska.melko{gap:1px}
+.pazl-vmeste{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 10px}
+.pazl-vmeste .btn{padding:8px 14px;font-size:14px}
+.pazl-vmeste input{flex:1 1 260px;min-width:0;padding:8px 10px;font-size:13px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit}
+.pazl-vmeste p{flex-basis:100%;margin:0;color:var(--gold);font-size:14px}
