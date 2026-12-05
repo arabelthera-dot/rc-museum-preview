@@ -1,0 +1,37 @@
+{
+  "name": "Музей русского искусства",
+  "short_name": "Музей русского искусства",
+  "description": "Картина, разобранная до последнего мазка: почему волна стоит именно так.",
+  "lang": "ru",
+  "dir": "ltr",
+  "id": "/muzei/iskusstvo/",
+  "start_url": "/muzei/iskusstvo/?utm_source=pwa",
+  "scope": "/muzei/iskusstvo/",
+  "display": "standalone",
+  "background_color": "#060d18",
+  "theme_color": "#060d18",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/rc-museum-preview/prevyu/pr-2195/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/rc-museum-preview/prevyu/pr-2195/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/rc-museum-preview/prevyu/pr-2195/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
