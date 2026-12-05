@@ -1,0 +1,12 @@
+/* «Расставь по порядку» (poryadok.js) */
+.por-spisok{list-style:none;padding:0;margin:14px 0 10px;max-width:680px;counter-reset:pk}
+.por-p{counter-increment:pk;margin-bottom:8px}
+.por-b{position:relative;display:block;width:100%;text-align:start;padding-block:10px 12px;padding-inline:44px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(233,227,211,.04);color:inherit;font:inherit;cursor:grab;touch-action:manipulation}
+.por-b::before{content:counter(pk);position:absolute;inset-inline-start:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--gold-g);color:var(--gold);font-size:12px;line-height:22px;text-align:center}
+.por-b:focus-visible{outline:3px solid #ffdf70}
+.por-p.vybran .por-b{border-color:var(--gold);background:var(--gold-g)}
+.por-p.verno .por-b{border-color:#6fbf73}
+.por-p.neverno .por-b{border-color:#c0574f}
+.por-kogda{display:block;color:var(--gold);font-size:13px;letter-spacing:.04em;margin-bottom:3px}
+.por-spisok.gotov .por-b{cursor:default}
+.por-kogda[hidden]{display:none}
